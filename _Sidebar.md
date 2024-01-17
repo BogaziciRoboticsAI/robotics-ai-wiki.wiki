@@ -1,5 +1,5 @@
 ## 👥 Bireysel Çalışma Takvimleri
-* [Erkam Kavak]()
+* [Erkam Kavak](https://github.com/BogaziciRoboticsAI/robotics-ai-wiki/wiki/Erkam-Kavak-%E2%80%90-Bireysel-%C3%87al%C4%B1%C5%9Fma-Takvimi(%C3%B6rnek))
 
-## 📋 Bireysel Raporlar
-* [Erkam Kavak]()
+## 📋 Bireysel Dokümantasyonlar
+* [Erkam Kavak](https://github.com/BogaziciRoboticsAI/robotics-ai-wiki/wiki/Erkam-Kavak-%E2%80%90-Bireysel-dok%C3%BCmantasyon(%C3%B6rnek))
