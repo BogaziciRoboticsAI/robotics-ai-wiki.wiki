@@ -8,3 +8,4 @@
 
 ## 📋 Bireysel Dokümantasyonlar
 * [Erkam Kavak](https://github.com/BogaziciRoboticsAI/robotics-ai-wiki/wiki/Erkam-Kavak-%E2%80%90-Bireysel-dok%C3%BCmantasyon(%C3%B6rnek))
+* [Semih Yılmaz](https://github.com/BogaziciRoboticsAI/robotics-ai-wiki/wiki/Semih-Y%C4%B1lmaz-%E2%80%90-Bireysel-Dok%C3%BCmantasyon)
