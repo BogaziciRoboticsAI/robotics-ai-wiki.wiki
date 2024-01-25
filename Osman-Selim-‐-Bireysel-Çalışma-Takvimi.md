@@ -1,4 +1,4 @@
-25.01.2023 görev 1 bitti, görev 2 de ilerleme kaydedildi
+25.01.2023
 
 | Gün | Çalışma Saati | Yapılanlar |
 | ---- | ---- | ---- |
