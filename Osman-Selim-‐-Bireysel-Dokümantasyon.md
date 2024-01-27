@@ -13,3 +13,9 @@ screen_height = root.winfo_screenheight()
 # Destroy the temporary window
 root.destroy()
 ```
+##### 3. görev
+- Canny edge detection ve contour algoritmaları hakkında bilgi edinmek için çok faydalı bir video
+
+```
+https://www.youtube.com/watch?v=JfaZNiEbreE
+```
